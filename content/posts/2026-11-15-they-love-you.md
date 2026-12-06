@@ -11,7 +11,7 @@ caption: ""
 description: A small top-down game from 2012, back in the browser.
 aliases: []
 ---
-They Love You is a small top-down arcade game. It was made by Paul Annesley, Zac Duff and myself for TIGJam Australia 2012. This new version re-designs several elements and makes it web-friendly (again). 
+They Love You is a small top-down arcade game. It was made by Paul Annesley, Zac Duff and myself for TIGJam Australia 2012, with music by Nathan Antony. This new version re-designs several elements and makes it web-friendly (again). 
 
 <!--more-->
 
